@@ -9,7 +9,7 @@ This wiki and the Mobile Chatbot [README](https://github.com/Grace-pauly/mobile-
 lot of information, please take your time and read these instructions carefully.
 
 Clone this wiki locally
-https://github.com/Grace-pauly/mobile-chatbot-8560-assignment3/wiki/_new
+https://github.com/Grace-pauly/mobile-chatbot-8560-assignment3/wiki
 
 
 
