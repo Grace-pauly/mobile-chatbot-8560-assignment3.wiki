@@ -18,6 +18,7 @@ Step 1: First of all, visit Paypal Developer Network, and on the screen that app
 After successful log-in, you will be able to access the dashboard. Click on Create App button.
 
 <img width="511" alt="image" src="https://user-images.githubusercontent.com/90855274/159782859-56b20147-c776-48f0-b304-8a8fce4e85c3.png">
+
 Step 2: Here is “Application details”, enter the name of your Application and click Create App Button.
 
 <img width="496" alt="image" src="https://user-images.githubusercontent.com/90855274/159782921-6106a6bc-b325-472c-85a3-b20703ef7aed.png">
