@@ -45,3 +45,6 @@ Some of the basic commands used by GitHub are as follows:
 * Git log: Displaying all the log information of one specific project, which can provide every information with committed changes.
 * Git log –summary: Provide more log details for identifying specific members who committed the same.
 * Git diff [source_branch] [target_branch]: This one normally is used before merging on a specific document. It helps for displaying current changes done on the existing document.
+
+
+Reference : https://www.educba.com/github-commands/
